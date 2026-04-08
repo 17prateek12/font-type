@@ -1,8 +1,9 @@
+"use client"; 
 import { useMemo, useState } from "react";
 
 export default function RecruiterMailComposer() {
   const fontOptions = {
-    "System Preferred": '-apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell, "Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Lucida Grande", Helvetica, Arial, sans-serif',
+    "System Preferred": '-apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell, "Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Lucida Grande", Helvetica, Arial, sans-serif',
     Inter: 'Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
     Roboto: 'Roboto, Arial, sans-serif',
     Arial: 'Arial, Helvetica, sans-serif',
@@ -27,6 +28,9 @@ Your Name`);
       fontFamily: fontOptions[selectedFont],
       fontSize: "14px",
       lineHeight: "21px",
+      fontWeight: 400,
+      fontStyle: "normal",
+      color: "rgb(0, 0, 0)",
     }),
     [selectedFont]
   );
